@@ -8,7 +8,7 @@
 <body>
     <div id="root">
         <nav>
-            <a href="/">Home</a>
+            <a href="/">HOME</a>
 
             <ul>
                 <li>
