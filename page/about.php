@@ -9,6 +9,7 @@
 
 <body>
     <h1>Sobre</h1>
+    <h2>v1.0.0</h2>
 </body>
 
 </html>
